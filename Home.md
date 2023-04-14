@@ -7,3 +7,5 @@ To create a virtual environment:
 ```bash
 python -m venv ~/venv
 ```
+
+Join group discord: https://discord.gg/Y8efNsyR
